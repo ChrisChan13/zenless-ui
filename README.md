@@ -1,3 +1,5 @@
+
+
 # Zenless UI
 一套基于 Vue 3.0 的仿绝区零桌面端组件库
 
@@ -5,7 +7,7 @@
 
 ## Install
 ```shell
-pnpm install zenless-ui -S
+pnpm add zenless-ui
 ```
 
 ## Quick Start
